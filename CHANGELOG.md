@@ -4,7 +4,17 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-09)
+## Unreleased (2026-12-29)
+
+<section class="bug-fixes">
+
+### Bug Fixes
+
+-   [`7c49f2c`](https://github.com/stdlib-js/stdlib/commit/7c49f2c843fa240adcc0a74bd641798d12d635ea) - return current elements for allowed duplicates [(#17929)](https://github.com/stdlib-js/stdlib/pull/17929)
+
+</section>
+
+<!-- /.bug-fixes -->
 
 <section class="commits">
 
@@ -12,6 +22,7 @@
 
 <details>
 
+-   [`7c49f2c`](https://github.com/stdlib-js/stdlib/commit/7c49f2c843fa240adcc0a74bd641798d12d635ea) - **fix:** return current elements for allowed duplicates [(#17929)](https://github.com/stdlib-js/stdlib/pull/17929) _(by Ujjwal Verma)_
 -   [`839bce5`](https://github.com/stdlib-js/stdlib/commit/839bce5a620d57010f1a6e1094eb81913cc1059a) - **refactor:** align iterator-validation error construction in three `@stdlib/iter` packages [(#12440)](https:-/github.com/stdlib-js/stdlib/pull/12440) _(by Philipp Burckhardt)_
 -   [`0287136`](https://github.com/stdlib-js/stdlib/commit/0287136074eb89eede83a3cae5c5b51a7760a57e) - **bench:** refactor to use string interpolation in `iter` [(#11612)](https://github.com/stdlib-js/stdlib/pull/11612) _(by Karan Anand)_
 
@@ -25,10 +36,11 @@
 
 ### Contributors
 
-A total of 2 people contributed to this release. Thank you to the following contributors:
+A total of 3 people contributed to this release. Thank you to the following contributors:
 
 -   Karan Anand
 -   Philipp Burckhardt
+-   Ujjwal Verma
 
 </section>
 
